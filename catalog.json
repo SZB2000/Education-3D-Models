@@ -170,7 +170,17 @@
       "triangles": 9446,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/0e985befc1462604831dc375081972cfe4fb8e96dd6655ed6a92c608cf139839.slab"
+    },
+    {
+      "id": "8c4e96b24f730d1df0e6",
+      "name": "dani",
+      "tier": "original",
+      "sha256": "16bb8c68fb8f419737b23d5496504e115ff03728ddae1a8192e33ed73067e3a7",
+      "bytes": 73934584,
+      "triangles": 1690422,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/16bb8c68fb8f419737b23d5496504e115ff03728ddae1a8192e33ed73067e3a7.slab"
     }
   ],
-  "updated": 1797746684
+  "updated": 1797746722
 }
