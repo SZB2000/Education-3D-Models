@@ -75,11 +75,11 @@
       "id": "2f895a947da4942cb047",
       "name": "smile_nude",
       "tier": "original",
-      "sha256": "8ffadd00aff6bf99095d8d3465774013aeef4f31f380d27bbbf807f3c23aa6a7",
+      "sha256": "ff8648df2ffd27949c5c23ebaa9e392646d55d06f5ad1efd46cdb74d4bc3176a",
       "bytes": 12537576,
       "triangles": 313942,
       "format": "slab1",
-      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/8ffadd00aff6bf99095d8d3465774013aeef4f31f380d27bbbf807f3c23aa6a7.slab"
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/ff8648df2ffd27949c5c23ebaa9e392646d55d06f5ad1efd46cdb74d4bc3176a.slab"
     },
     {
       "id": "33b9a2ec0565023de85b",
@@ -172,5 +172,5 @@
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/0e985befc1462604831dc375081972cfe4fb8e96dd6655ed6a92c608cf139839.slab"
     }
   ],
-  "updated": 1797746665
+  "updated": 1797746684
 }
