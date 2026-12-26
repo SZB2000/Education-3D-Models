@@ -220,7 +220,17 @@
       "triangles": 235305,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/f4b419105281d8f840f6ece26f3d1fb4ee610658468f69978ed43ecf6d382812.slab"
+    },
+    {
+      "id": "331434125740c0510ff2",
+      "name": "girl_dancing_naked",
+      "tier": "original",
+      "sha256": "e284d0c742a47f302fc20d7ee8f7bc12d0a8bfc2a008cd3f57769a144fae40ec",
+      "bytes": 81431764,
+      "triangles": 41881,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/e284d0c742a47f302fc20d7ee8f7bc12d0a8bfc2a008cd3f57769a144fae40ec.slab"
     }
   ],
-  "updated": 1798312214
+  "updated": 1798313413
 }
