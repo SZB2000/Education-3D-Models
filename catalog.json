@@ -200,7 +200,17 @@
       "triangles": 74124,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/d501caf2c475743f6c456c1064efb25228c7a36f2c958039d6c1d1005270b978.slab"
+    },
+    {
+      "id": "1283bc79103e1a6d5d9a",
+      "name": "sexy_patient_escape",
+      "tier": "original",
+      "sha256": "473cf414d86b71460198eca52341796a620133aaafc4d92838ab3d3cfc7a5778",
+      "bytes": 102063376,
+      "triangles": 53696,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/473cf414d86b71460198eca52341796a620133aaafc4d92838ab3d3cfc7a5778.slab"
     }
   ],
-  "updated": 1798311643
+  "updated": 1798311690
 }
