@@ -180,7 +180,17 @@
       "triangles": 1690422,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/16bb8c68fb8f419737b23d5496504e115ff03728ddae1a8192e33ed73067e3a7.slab"
+    },
+    {
+      "id": "0270ed15c4e240d45cbf",
+      "name": "sexy_back_woman",
+      "tier": "original",
+      "sha256": "c8039d296d2394250345a20a08dae266f757cf98afbadd75775e536950573ee7",
+      "bytes": 32403512,
+      "triangles": 908846,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/c8039d296d2394250345a20a08dae266f757cf98afbadd75775e536950573ee7.slab"
     }
   ],
-  "updated": 1797746722
+  "updated": 1798311584
 }
