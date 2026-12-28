@@ -280,7 +280,17 @@
       "triangles": 1689120,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/ac4b92896bcb6eb91e9e067e9244f17a3d58ca6cf8ecf2320fee1ad87643cf35.slab"
+    },
+    {
+      "id": "df28cd7a877efb2c8efd",
+      "name": "crimson_nurse",
+      "tier": "original",
+      "sha256": "2c1dc69958800f51a4602ed19f2541766a070744f1e88c172c475a20de269505",
+      "bytes": 56080484,
+      "triangles": 1473824,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/2c1dc69958800f51a4602ed19f2541766a070744f1e88c172c475a20de269505.slab"
     }
   ],
-  "updated": 1798448640
+  "updated": 1798448726
 }
