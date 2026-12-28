@@ -250,7 +250,17 @@
       "triangles": 1494468,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/0bb06e3ddb49f08498fa854e72e38cd08fd6e293d3d73f16547494b713881029.slab"
+    },
+    {
+      "id": "4688c88e9150eba9c127",
+      "name": "akmn",
+      "tier": "original",
+      "sha256": "5b780a9b445cfc1f34971a2bef9a454fb7529722054fb41f850b48ce3f18ecb2",
+      "bytes": 49809404,
+      "triangles": 45726,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/5b780a9b445cfc1f34971a2bef9a454fb7529722054fb41f850b48ce3f18ecb2.slab"
     }
   ],
-  "updated": 1798448095
+  "updated": 1798448153
 }
