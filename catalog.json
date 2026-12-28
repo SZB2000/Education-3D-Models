@@ -270,7 +270,17 @@
       "triangles": 753364,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/150748ebc92837bdc6800a196d60d5c6d2e329553860276a23004657c6565b18.slab"
+    },
+    {
+      "id": "29bf336e6c1b9e8e85f3",
+      "name": "like_a__lili_tekken_8_stretch",
+      "tier": "original",
+      "sha256": "ac4b92896bcb6eb91e9e067e9244f17a3d58ca6cf8ecf2320fee1ad87643cf35",
+      "bytes": 58941708,
+      "triangles": 1689120,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/ac4b92896bcb6eb91e9e067e9244f17a3d58ca6cf8ecf2320fee1ad87643cf35.slab"
     }
   ],
-  "updated": 1798448339
+  "updated": 1798448640
 }
