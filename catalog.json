@@ -240,7 +240,17 @@
       "triangles": 55470,
       "format": "slab1",
       "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/3ec8ac8f75d7aed40ff616d7bd059a930fb6988b7249d82568f940ca666792d4.slab"
+    },
+    {
+      "id": "910258f6d8e66269815c",
+      "name": "beauty_sit_female",
+      "tier": "original",
+      "sha256": "0bb06e3ddb49f08498fa854e72e38cd08fd6e293d3d73f16547494b713881029",
+      "bytes": 55287812,
+      "triangles": 1494468,
+      "format": "slab1",
+      "url": "https://github.com/SZB2000/Education-3D-Models/releases/download/models-v1/0bb06e3ddb49f08498fa854e72e38cd08fd6e293d3d73f16547494b713881029.slab"
     }
   ],
-  "updated": 1798313497
+  "updated": 1798448095
 }
